@@ -12,6 +12,18 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+## Deploy (Free)
+
+**Streamlit Community Cloud** — one-click deployment from this GitHub repo:
+
+1. Go to [share.streamlit.io](https://share.streamlit.io)
+2. Sign in with GitHub
+3. Click **"Deploy an app"**
+4. Select this repo, branch `main`, entry point `app.py`
+5. Click **Deploy**
+
+Your dashboard will be live at `https://<you>-portfolio-dashboard.streamlit.app`. It auto-redeploys on every push to `main` — no GitHub Actions needed.
+
 ## Data
 
 The starter file is:
