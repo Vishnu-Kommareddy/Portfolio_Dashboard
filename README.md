@@ -1,3 +1,12 @@
+---
+title: Portfolio Dashboard
+emoji: 📊
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 7860
+---
+
 # Portfolio Dashboard
 
 Interactive Streamlit dashboard for tracking and analyzing an Indian equity portfolio using Yahoo Finance live data.
