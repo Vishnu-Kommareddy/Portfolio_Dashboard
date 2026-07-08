@@ -74,14 +74,18 @@ def pct(value: float) -> str:
 
 @st.cache_data(ttl=900)
 def download_prices(symbols: tuple[str, ...], period: str) -> pd.DataFrame:
-    data = yf.download(
-        list(symbols),
-        period=period,
-        auto_adjust=True,
-        progress=False,
-        group_by="column",
-        threads=True,
-    )
+    try:
+        data = yf.download(
+            list(symbols),
+            period=period,
+            auto_adjust=True,
+            progress=False,
+            group_by="column",
+            threads=True,
+        )
+    except Exception:
+        return pd.DataFrame()
+
     if data.empty:
         return pd.DataFrame()
 
